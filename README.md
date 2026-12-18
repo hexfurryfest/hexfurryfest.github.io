@@ -85,3 +85,10 @@ The following represents an example of the contents of a `config.json` file:
     ]
 }
 ```
+
+
+notes:
+data for poster sizes (default is 1x1 and the script can resize them based on defined values)
+switch between custom event screen and general screen
+custom event screen can switch between dmx/audiolink/auto/none
+general screen can switch between audiolink/none
